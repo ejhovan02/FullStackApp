@@ -1,0 +1,66 @@
+@page "/fetchproducts"
+@inject HttpClient Http
+@using System.Net.Http;
+@using System.Net.Http.Json;
+@using MyApp.Shared.Models;
+
+<h3>Product List</h3>
+
+@if (statusMessage == "loading")
+{
+    <p>Loading...</p>
+}
+else if (statusMessage != null)
+{
+    <p class="text-danger">@statusMessage</p>
+}
+else if (products != null)
+{
+    <ul>
+        @foreach (var product in products)
+        {
+            <li>
+                @product.Name - $@product.Price
+                @if (product.Category != null)
+                {
+                    <span> (Category: @product.Category.Name)</span>
+                }
+                else
+                {
+                    <span> (No Category)</span>
+                }
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    private Product[]? products;
+    private string? statusMessage = "loading";
+    private bool isDataLoaded = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!isDataLoaded)
+        {
+            await FetchData();
+        }
+    }
+
+    private async Task FetchData()
+    {
+        statusMessage = "loading";
+
+        try
+        {
+            // Fetch data from the API endpoint
+            products = await Http.GetFromJsonAsync<Product[]>("http://localhost:5248/api/products");
+            statusMessage = null; // Clear status if successful
+            isDataLoaded = true;
+        }
+        catch (Exception ex)
+        {
+            statusMessage = $"Error fetching products: {ex.Message}";
+        }
+    }
+}

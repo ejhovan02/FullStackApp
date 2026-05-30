@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClientApp/ClientApp.csproj" />
+  <Project Path="MyApp.Shared/MyApp.Shared.csproj" />
+  <Project Path="ServerApp/ServerApp.csproj" />
+</Solution>

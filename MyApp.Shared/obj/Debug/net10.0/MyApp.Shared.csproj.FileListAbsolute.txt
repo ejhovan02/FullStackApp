@@ -1,0 +1,11 @@
+C:\C# Projects\FullStackApp\MyApp.Shared\bin\Debug\net10.0\MyApp.Shared.deps.json
+C:\C# Projects\FullStackApp\MyApp.Shared\bin\Debug\net10.0\MyApp.Shared.dll
+C:\C# Projects\FullStackApp\MyApp.Shared\bin\Debug\net10.0\MyApp.Shared.pdb
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.AssemblyInfoInputs.cache
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.AssemblyInfo.cs
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.csproj.CoreCompileInputs.cache
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.dll
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\refint\MyApp.Shared.dll
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\MyApp.Shared.pdb
+C:\C# Projects\FullStackApp\MyApp.Shared\obj\Debug\net10.0\ref\MyApp.Shared.dll
